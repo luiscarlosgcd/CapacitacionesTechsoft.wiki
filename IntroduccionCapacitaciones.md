@@ -21,15 +21,16 @@ Principio que permite la posibilidad de crear clases dentro de otras clases. Log
 ### Polimorfismo
 Este es la habilidad de un objeto de realizar una acción de diferentes maneras, utilizando métodos iguales que se implementen de forma diferente en varias clases.
 
-##Principios SOLID
-SOLID
-(
-* S – Single Responsibility Principle (SRP)
-* O – Open/Closed Principle (OCP)
-* L – Liskov Substitution Principle (LSP)
-* I – Interface Segregation Principle (ISP)
-* D – Dependency Inversion Principle (DIP)
-)
+## Principios SOLID
+> SOLID
+> (
+> * S – Single Responsibility Principle (SRP)
+> * O – Open/Closed Principle (OCP)
+> * L – Liskov Substitution Principle (LSP)
+> * I – Interface Segregation Principle (ISP)
+> * D – Dependency Inversion Principle (DIP)
+> )
+
 Serie de directrices en la programación de software orientada a objetos que facilitan la creación de sistemas de software más comprensibles, flexibles y mantenibles. Estos principios ayudan a los desarrolladores a evitar ciertos problemas comunes en la programación, como el acoplamiento rígido o la dependencia excesiva entre componentes del software.
 
 ###
