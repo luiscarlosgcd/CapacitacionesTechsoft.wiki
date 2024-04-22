@@ -1,6 +1,6 @@
 # FUNDAMENTOS DE DESARROLLO DE SOFTWARE - TECHSOFT
 
-En este jupyter notebook estaremos repasando algunos conceptos de gran importancia como introduccion a las capacitaciones. 
+En esta WIKI estaremos repasando algunos conceptos de gran importancia como introduccion a las capacitaciones. 
 - Nombre: Luis Carlos Gutiérrez Calderón.
 - Fecha: 21/04/2024
 
