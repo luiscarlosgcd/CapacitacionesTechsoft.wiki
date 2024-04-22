@@ -12,7 +12,7 @@ La programacion orientada a objetos es un paradigma encargado de la creacion de 
 ### Encapsulacion
 Principio que permite dar un **nivel de proteccion**(publico, privado o protegido) a tus objetos. De esta manera no puedes acceder o modificar a estos mas que atraves de algun **metodo** publico y seguro.
 `
-# Generamos una clase que hace uso del encapsulamiento
+''' Generamos una clase que hace uso del encapsulamiento '''
 class Carro:
   def __init__(self):
     self.__propietario = "Luis Carlos"
@@ -27,14 +27,14 @@ class Carro:
     print(self.__propietario);
 `
 `
-# Observamos que __modificarPropietario no es accesible fuera de la clase
+''' Observamos que __modificarPropietario no es accesible fuera de la clase '''
 carroError = Carro()
 
 carroError.__modificarPropietario("Roberto")
 carroError.mostrarPropietario()
 `
 `
-# Mientras que modificarPropietario no es accesible fuera de la clase
+''' Mientras que modificarPropietario no es accesible fuera de la clase '''
 carroError = Carro()
 
 carroError.modificarPropietario("Roberto")
@@ -62,11 +62,11 @@ class Bicicleta(Vehiculo):
     def mover(self):
         return f"La bicicleta {self.marca} avanza pedaleando en el camino."
 
-# Crear instancias de Coche y Bicicleta
+''' Crear instancias de Coche y Bicicleta '''
 coche = Coche("Toyota")
 bicicleta = Bicicleta("Giant")
 
-# Utilizar los métodos heredados y sobreescritos
+''' Utilizar los métodos heredados y sobreescritos '''
 print(coche.mover())
 print(bicicleta.mover())
 `
