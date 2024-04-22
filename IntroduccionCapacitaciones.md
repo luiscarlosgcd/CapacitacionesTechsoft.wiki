@@ -29,7 +29,7 @@ Este es la habilidad de un objeto de realizar una acción de diferentes maneras,
 > * I – Interface Segregation Principle (Principio de Segregación de la Interfaz)
 > * D – Dependency Inversion Principle (Principio de Inversión de Dependencias)
 
-Serie de directrices en la programación de software orientada a objetos que facilitan la creación de sistemas de software más comprensibles, flexibles y mantenibles. Estos principios ayudan a los desarrolladores a evitar ciertos problemas comunes en la programación, como el acoplamiento rígido o la dependencia excesiva entre componentes del software.
+Serie de directrices en la programación orientada a objetos que facilitan la creación de sistemas de software más comprensibles, flexibles y mantenibles. Estos principios ayudan a los desarrolladores a evitar ciertos problemas comunes en la programación, como el acoplamiento rígido o la dependencia excesiva entre componentes del software.
 
 ### Principio de Responsabilidad Unica
 Este principio hace referencia a _divide y venceras_, donde dice que una clase deberia tener una, y solo una, razón para cambiar. Dividiendo asi el software en partes mas pequeñas permitiendo que este sea mas manejable faciles de manipular.
@@ -45,6 +45,9 @@ Sugiere que una interfaz deberia ser especificas para un tipo de "cliente", en l
 
 ### Principio de Inversión de Dependencias
 Recomienda que dependas mayormente de abstracciones, y no de clases concretas; especialmente en modulos de alto nivel.
+
+
+## Arquitectura Orientada a Dominio (DDD)
 
 
 ## Referencias bibliograficas
