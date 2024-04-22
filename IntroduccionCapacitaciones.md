@@ -41,7 +41,7 @@ Se propone que una clase debe ser capaz de extender su comportamiento sin tener 
 Este principio afirma que los objetos de una superclase o clase base deben ser sustituibles por objetos de sus subclases sin afectar la exactitud del programa.  
 
 ### Principio de Segregación de la Interfaz
-Sugiere que una interfaz deberia ser especificas para un tipo de "cliente", en lugar de una interfaz general
+Sugiere que una interfaz deberia ser especifica para un tipo de "cliente", en lugar de una interfaz general
 
 ### Principio de Inversión de Dependencias
 Recomienda que dependas mayormente de abstracciones, y no de clases concretas; especialmente en modulos de alto nivel.
