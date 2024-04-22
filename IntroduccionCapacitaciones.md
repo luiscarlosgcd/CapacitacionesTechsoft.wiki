@@ -22,19 +22,31 @@ Principio que permite la posibilidad de crear clases dentro de otras clases. Log
 Este es la habilidad de un objeto de realizar una acción de diferentes maneras, utilizando métodos iguales que se implementen de forma diferente en varias clases.
 
 ## Principios SOLID
-> SOLID
-> (
-> * S – Single Responsibility Principle (SRP)
-> * O – Open/Closed Principle (OCP)
-> * L – Liskov Substitution Principle (LSP)
-> * I – Interface Segregation Principle (ISP)
-> * D – Dependency Inversion Principle (DIP)
-> )
+
+> * S – Single Responsibility Principle (Principio de Responsabilidad Unica)
+> * O – Open/Closed Principle (Principio de Abierto/Cerrado)
+> * L – Liskov Substitution Principle (Principio de Sustitución de Liskov)
+> * I – Interface Segregation Principle (Principio de Segregación de la Interfaz)
+> * D – Dependency Inversion Principle (Principio de Inversión de Dependencias)
 
 Serie de directrices en la programación de software orientada a objetos que facilitan la creación de sistemas de software más comprensibles, flexibles y mantenibles. Estos principios ayudan a los desarrolladores a evitar ciertos problemas comunes en la programación, como el acoplamiento rígido o la dependencia excesiva entre componentes del software.
 
-###
+### Principio de Responsabilidad Unica
+Este principio hace referencia a _divide y venceras_, donde dice que una clase deberia tener una, y solo una, razón para cambiar. Dividiendo asi el software en partes mas pequeñas permitiendo que este sea mas manejable faciles de manipular.
+
+### Principio de Abierto/Cerrado
+Se propone que una clase debe ser capaz de extender su comportamiento sin tener que modificarse.
+
+### Principio de sustitucion de Liskov
+Este principio afirma que los objetos de una superclase o clase base deben ser sustituibles por objetos de sus subclases sin afectar la exactitud del programa.  
+
+### Principio de Segregación de la Interfaz
+Sugiere que una interfaz deberia ser especificas para un tipo de "cliente", en lugar de una interfaz general
+
+### Principio de Inversión de Dependencias
+Recomienda que dependas mayormente de abstracciones, y no de clases concretas; especialmente en modulos de alto nivel.
 
 
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
+- María José Martín. (2018, November 21). SOLID: los 5 principios que te ayudarán a desarrollar software de calidad. Retrieved April 22, 2024, from Profile Software Services website: https://profile.es/blog/principios-solid-desarrollo-software-calidad/
