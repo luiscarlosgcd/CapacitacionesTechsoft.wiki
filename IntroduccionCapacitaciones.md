@@ -49,6 +49,11 @@ Recomienda que dependas mayormente de abstracciones, y no de clases concretas; e
 
 ## Arquitectura Orientada a Dominio (DDD)
 Metodologia de diseño de software enfocada en la complejidad de los procesos empresariales, especialmente para sistemas con **alto nivel de modularidad**. Donde coloca el dominio y logica en el centro del proceso de diseño, permitiendo reglejar reglas intrincadas y procesos del dominio empresarial sin necesidad de tener las conexiones a bases de datos.
+Este es reconocido como una arquitectura en capas, donde tipicamente se incluye: 
+- Capa de dominio: Logica y reglas del negocio. Libre de la logica relacionada con la aplicacion o base de datos, permitiendo la abstraccion y permitir que el software sea expandible sin necesidad de ser modificado. 
+- Capa de presentacion:  Vistas del sistema. Interfaz del usuario.
+- Capa de aplicacion: Intermedio entre la capa de presentacion y capa de dominio, gestionando el flujo de tareas y logica del software.
+- Capa de infraestructura: Encargado de comunicaciones externas, como bases de datos, archivos y otras interfaces necesarias.
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9a6b35d3-86ff-4019-90bf-b3f8549e5e34)
 
