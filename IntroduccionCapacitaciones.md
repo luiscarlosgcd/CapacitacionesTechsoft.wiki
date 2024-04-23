@@ -150,7 +150,14 @@ Normalmente estos mensajes son mas grandes y complejos. Permitiendo solamente fo
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8c3eec4-69ad-41e9-90dd-14422d8c1349)
 
 
-## ¿Que es un Token JWT? ¿Como se compone un token JWT?
+## Token JWT
+
+### ¿Que es un token?
+Mecanismo para propragar de forma seguridad con una serie de claims o privilegios; codificados en objetos de tipo JSON, incrustados dentro del payload o cuerpo del mensaje.
+Este es una gran cadena de texto codificada en Base64 dividida en 3 partes. 
+1. Header: Encabezado donde se indica por lo menos el algoritmo y el tipo de token. 
+2. Payload: Donde aparecen los datos de usuario y privilegios, asi como toda la informacion que nos interesa o creamos convenientes.
+3. Signature: Firma que permite verificar si el token es valido. Donde podemos verificar que el remitente es quien dice ser, y que el mensaje no ha sido modificado en elcamino. 
 
 
 ## ¿Que es Markdown?
