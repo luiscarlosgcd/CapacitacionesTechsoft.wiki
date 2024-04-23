@@ -65,9 +65,18 @@ Puesto que el codigo para la nueva funcionalidad aun no ha sido implementado, es
 - Hacer que la prueba pase: Escribir el codigo minimo necesario (KISS, DRY y YAGNI) con el objetivo que la prueba pase rapidamente, sin preocuparse por calidad o eficiencia del codigo. 
 - Refactorizar: Mejorar y optimizar el codigo sin alterar su funcionalidad, eliminando redundancias, mejorando la legibilidad y la eficiencia. 
 
-
-
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/7cdc5fb7-9211-4ada-b71f-54f7b05159e4)
+
+
+## Arquitectura Orientada a Comportamiento (BDD)
+Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equipo de tecnologia y equipo de negocio atraves de un lenguaje compartido para la comprension de los comportamientos deseados del sistema. De este deriva TDD y DDD. El proceso de BDD es el siguiente. 
+1. Definion de comportamientos: Se discuten las necesidades y comportamientos deseados del sistema por todo el equipo de trabajo.
+2. Escritura de escenarios: Los comportamientos deben ser transformados en escenariso escritos en lenguaje natural utilizando el formato "dado - cuando - entonces)
+3. Automatizacion de pruebas: Los escenarios se transforman en pruebas automatizadas.
+4. Desarrollo: Se escribe el codigo necesario para que las pruebas pase. 
+5. Refinamiento continuo: Se actualiza el codigo.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a7596f56-8ed4-41d7-a393-e5931a3f6ecf)
 
 
 ## Referencias bibliograficas
