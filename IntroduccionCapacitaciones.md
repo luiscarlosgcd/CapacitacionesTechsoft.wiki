@@ -83,16 +83,43 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/aba36c74-8cc4-4a06-b5a4-2a68db819f57)
 
 
-##Tipos de Patrones de Diseño
+## Tipos de Patrones de Diseño
 Son soluciones habituales a problemas comunes en el diseño de software. Cada patron es una guia para la solucion de un problema en especifico.
 1. Patrones creacionales
-> - Metodo de Fabrica
-> - Fabrica abstracta
-> - Contructor
-> - Prototipo
-> - Singleton
-2. patrones estructurales
+> - Metodo de Fabrica: Creacion de objetos sin especificar la clase exacta del objeto que sera creado
+> - Fabrica abstracta: Interfaz para crear familias de objetos relacionados sin especificar sus clases concretas.
+> - Contructor: Separa la construcción de un objeto complejo de su representación, permitiendo el mismo proceso de construcción para crear diferentes representaciones.
+> - Prototipo:  Permite copiar objetos existentes sin hacer el código dependiente de sus clases (DRY).
+> - Unico: Asegura que una clase solo tenga una instancia y proporciona un punto de acceso global a ella.
+2. Patrones estructurales
+> - Adaptador: Permite que interfaces incompatibles colaboren.
+> - Puente: Desacopla una abstracción de su implementación para que las dos puedan variar independientemente.
+> - Composicion: Permite que los clientes traten de manera uniforme los objetos individuales y las composiciones de objetos.
+> - Decorador: Añade responsabilidades adicionales a un objeto de manera dinámica.
+> - Fachada: Proporciona una interfaz unificada a un conjunto de interfaces en un subsistema, facilitando su uso.
+> - Flyweight: Reduce el costo de crear y manipular una gran cantidad de objetos similares.
+> - Proxy: Proporciona un sustituto o representante de otro objeto para controlar el acceso a este.
+Patrones de comportamiento
+> - Cadena de responsabilidad: Permite pasar solicitudes a lo largo de una cadena de posibles manejadores hasta que uno de ellos maneje la solicitud.
+> - Comando: Convierte una solicitud en un objeto independiente que contiene toda la información sobre la solicitud.
+> - Iterador: Proporciona una manera de acceder a los elementos de un objeto agregado secuencialmente sin exponer su representación subyacente.
+> - Mediador: Reduce el acoplamiento entre clases al actuar como un intermediario.
+> - Recuerdo: Permite guardar y restaurar el estado anterior de un objeto sin revelar los detalles de su implementación.
+> - Observador: Permite que un objeto notifique a otros objetos sobre cambios en su estado.
+> - State: Permite a un objeto alterar su comportamiento cuando su estado interno cambia.
+> - Estrategia: Permite seleccionar un algoritmo en tiempo de ejecución.
+> - Metodo de plantilla: Define el esqueleto de un algoritmo en la superclase pero permite que las subclases sobreescriban pasos específicos del algoritmo sin cambiar su estructura.
+> - Visitante: Permite añadir nuevas operaciones a una clase existente sin modificarla.
 
+
+## Patron Model-View-Controller (MVC) 
+Este patron es utilizado para desarrollar interfaces de manera ordenada y modular. Este se divide en modulo, vista y controlador donde todos estos trabajan en equipo para regresar un resultado al cliente desde el servidor. Aqui explico lo que hace cada componente: 
+1. Modelo: Responsable de gestionar los datos, la logica y reglas o validaciones de la aplicacion.
+2. Controladores: Intermediario entre el Modelo y la Vista. Recibe este las entrada de los usuarios por la vista y los procesa para decidir que acciones tomar. Gestionando la logica de control y las decisiones de entrada.
+3. Vista: Representacion de salida de informacion como una interfaz grafica. Este muestra datos al usuario y envia acciones al controlador. 
+ 
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/5a41297f-58b1-4951-a123-5e02ff27b9c8)
 
 
 ## Referencias bibliograficas
@@ -102,3 +129,4 @@ Son soluciones habituales a problemas comunes en el diseño de software. Cada pa
 - de, C. (2005, November 10). Desarrollo guiado por pruebas. Retrieved April 23, 2024, from Wikipedia.org website: https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas
 - Jose Ignacio Herranz. (2011, January 17). TDD como metodología de diseño de software. Retrieved April 23, 2024, from Paradigmadigital.com website: https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/
 - Sergio Darias. (2024, January 19). Retrieved April 23, 2024, from Intelequia website: https://intelequia.com/es/blog/post/cu%C3%A1ndo-usar-bdd-vs-tdd-diferencias-y-casos-de-uso#:~:text=BDD%20(Behavior%20Driven%20Development)%20es,de%20un%20lenguaje%20natural%20compartido.
+- refactoring. (2014). Retrieved April 23, 2024, from Refactoring.guru website: https://refactoring.guru/es/design-patterns/catalog
