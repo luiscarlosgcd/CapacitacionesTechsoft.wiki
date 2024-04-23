@@ -121,13 +121,25 @@ Este patron es utilizado para desarrollar interfaces de manera ordenada y modula
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8220aa8-32ee-470a-8491-6c0b55478f6c)
 
 
-##¿Que es Arquitectura Orientada a los Servicios (SOA)?
+## ¿Que es Arquitectura Orientada a los Servicios (SOA)?
 Tipo de diseño de software que permite reutilizar los elementos debido a las interfaces de servicios que se comunican a traves de la red con un lenguaje comun. 
 Un servicio es una unidad independiente de una o mas funciones para una tarea especifica.Es decir que integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/ecfd0fc9-e786-47d8-b758-349f7da65695)
 
+## ¿Que es un API Rest
 
+
+## ¿Que es un API SOAP?
+
+
+## ¿Que es un Token JWT? ¿Como se compone un token JWT?
+
+
+## ¿Que es Markdown?
+
+
+## Comandos Basicos de Git
 
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
