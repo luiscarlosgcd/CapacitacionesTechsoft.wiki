@@ -76,7 +76,9 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 4. Desarrollo: Se escribe el codigo necesario para que las pruebas pase. 
 5. Refinamiento continuo: Se actualiza el codigo.
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a7596f56-8ed4-41d7-a393-e5931a3f6ecf)
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8e1f1a5b-8270-45e9-a586-e683bb1d34c6)
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/aba36c74-8cc4-4a06-b5a4-2a68db819f57)
 
 
 ## Referencias bibliograficas
@@ -84,3 +86,4 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 - María José Martín. (2018, November 21). SOLID: los 5 principios que te ayudarán a desarrollar software de calidad. Retrieved April 22, 2024, from Profile Software Services website: https://profile.es/blog/principios-solid-desarrollo-software-calidad/
 - xurxodev. (2014). Retrieved April 22, 2024, from Blogspot.com website: https://xurxodeveloper.blogspot.com/2014/01/ddd-la-logica-de-dominio-es-el-corazon.html
 - de, C. (2005, November 10). Desarrollo guiado por pruebas. Retrieved April 23, 2024, from Wikipedia.org website: https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas
+- Jose Ignacio Herranz. (2011, January 17). TDD como metodología de diseño de software. Retrieved April 23, 2024, from Paradigmadigital.com website: https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/
