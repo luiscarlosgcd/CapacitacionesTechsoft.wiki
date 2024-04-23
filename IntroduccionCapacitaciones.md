@@ -176,3 +176,4 @@ Este es una gran cadena de texto codificada en Base64 dividida en 3 partes.
 - redhat. (2024). Retrieved April 23, 2024, from Redhat.com website: https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture
 - IBM. (2024). Retrieved April 23, 2024, from Ibm.com website: https://www.ibm.com/mx-es/topics/rest-apis
 - AWS. (2023). Retrieved April 23, 2024, from Amazon Web Services, Inc. website: https://aws.amazon.com/es/compare/the-difference-between-soap-rest/
+- Miguel, L. (2020, January 17). Qué es Json Web Token y cómo funciona. Retrieved April 23, 2024, from OpenWebinars.net website: https://openwebinars.net/blog/que-es-json-web-token-y-como-funciona/
