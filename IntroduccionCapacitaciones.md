@@ -48,8 +48,13 @@ Recomienda que dependas mayormente de abstracciones, y no de clases concretas; e
 
 
 ## Arquitectura Orientada a Dominio (DDD)
+Metodologia de diseño de software enfocada en la complejidad de los procesos empresariales, especialmente para sistemas con **alto nivel de modularidad**. Donde coloca el dominio y logica en el centro del proceso de diseño, permitiendo reglejar reglas intrincadas y procesos del dominio empresarial sin necesidad de tener las conexiones a bases de datos.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9a6b35d3-86ff-4019-90bf-b3f8549e5e34)
+
 
 
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
 - María José Martín. (2018, November 21). SOLID: los 5 principios que te ayudarán a desarrollar software de calidad. Retrieved April 22, 2024, from Profile Software Services website: https://profile.es/blog/principios-solid-desarrollo-software-calidad/
+- xurxodev. (2014). Retrieved April 22, 2024, from Blogspot.com website: https://xurxodeveloper.blogspot.com/2014/01/ddd-la-logica-de-dominio-es-el-corazon.html
