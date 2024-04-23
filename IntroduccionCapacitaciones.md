@@ -99,7 +99,7 @@ Son soluciones habituales a problemas comunes en el diseño de software. Cada pa
 > - Fachada: Proporciona una interfaz unificada a un conjunto de interfaces en un subsistema, facilitando su uso.
 > - Flyweight: Reduce el costo de crear y manipular una gran cantidad de objetos similares.
 > - Proxy: Proporciona un sustituto o representante de otro objeto para controlar el acceso a este.
-Patrones de comportamiento
+3. Patrones de comportamiento
 > - Cadena de responsabilidad: Permite pasar solicitudes a lo largo de una cadena de posibles manejadores hasta que uno de ellos maneje la solicitud.
 > - Comando: Convierte una solicitud en un objeto independiente que contiene toda la información sobre la solicitud.
 > - Iterador: Proporciona una manera de acceder a los elementos de un objeto agregado secuencialmente sin exponer su representación subyacente.
@@ -118,8 +118,15 @@ Este patron es utilizado para desarrollar interfaces de manera ordenada y modula
 2. Controladores: Intermediario entre el Modelo y la Vista. Recibe este las entrada de los usuarios por la vista y los procesa para decidir que acciones tomar. Gestionando la logica de control y las decisiones de entrada.
 3. Vista: Representacion de salida de informacion como una interfaz grafica. Este muestra datos al usuario y envia acciones al controlador. 
  
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8220aa8-32ee-470a-8491-6c0b55478f6c)
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/5a41297f-58b1-4951-a123-5e02ff27b9c8)
+
+##¿Que es Arquitectura Orientada a los Servicios (SOA)?
+Tipo de diseño de software que permite reutilizar los elementos debido a las interfaces de servicios que se comunican a traves de la red con un lenguaje comun. 
+Un servicio es una unidad independiente de una o mas funciones para una tarea especifica.Es decir que integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/ecfd0fc9-e786-47d8-b758-349f7da65695)
+
 
 
 ## Referencias bibliograficas
@@ -130,3 +137,4 @@ Este patron es utilizado para desarrollar interfaces de manera ordenada y modula
 - Jose Ignacio Herranz. (2011, January 17). TDD como metodología de diseño de software. Retrieved April 23, 2024, from Paradigmadigital.com website: https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/
 - Sergio Darias. (2024, January 19). Retrieved April 23, 2024, from Intelequia website: https://intelequia.com/es/blog/post/cu%C3%A1ndo-usar-bdd-vs-tdd-diferencias-y-casos-de-uso#:~:text=BDD%20(Behavior%20Driven%20Development)%20es,de%20un%20lenguaje%20natural%20compartido.
 - refactoring. (2014). Retrieved April 23, 2024, from Refactoring.guru website: https://refactoring.guru/es/design-patterns/catalog
+- redhat. (2024). Retrieved April 23, 2024, from Redhat.com website: https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture
