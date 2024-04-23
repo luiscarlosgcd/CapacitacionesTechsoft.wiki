@@ -76,7 +76,7 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 4. Desarrollo: Se escribe el codigo necesario para que las pruebas pase. 
 5. Refinamiento continuo: Se actualiza el codigo.
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8e1f1a5b-8270-45e9-a586-e683bb1d34c6)
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/014618f1-750d-4cff-b548-afe15e9c20fb)
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/aba36c74-8cc4-4a06-b5a4-2a68db819f57)
 
