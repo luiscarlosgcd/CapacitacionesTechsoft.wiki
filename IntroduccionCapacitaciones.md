@@ -83,6 +83,18 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/aba36c74-8cc4-4a06-b5a4-2a68db819f57)
 
 
+##Tipos de Patrones de Diseño
+Son soluciones habituales a problemas comunes en el diseño de software. Cada patron es una guia para la solucion de un problema en especifico.
+1. Patrones creacionales
+> - Metodo de Fabrica
+> - Fabrica abstracta
+> - Contructor
+> - Prototipo
+> - Singleton
+2. patrones estructurales
+
+
+
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
 - María José Martín. (2018, November 21). SOLID: los 5 principios que te ayudarán a desarrollar software de calidad. Retrieved April 22, 2024, from Profile Software Services website: https://profile.es/blog/principios-solid-desarrollo-software-calidad/
