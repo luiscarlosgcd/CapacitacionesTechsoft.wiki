@@ -127,10 +127,27 @@ Un servicio es una unidad independiente de una o mas funciones para una tarea es
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/ecfd0fc9-e786-47d8-b758-349f7da65695)
 
-## ¿Que es un API Rest
+## ¿Que es un API REST
+Solucitudes HTTP para realizar funciones tipo CRUD (Create, Remove, Update y Delete) como intercambio de datos. 
+REST es una arquitectura de software que impone como debe de funcionar una API con los siguientes 6 principios.
+> 1. Arquitectura cliente-servidor: remitente y receptor son independientes entre si en lo que respecta de tecnologias o plataformas.
+> 2. En capas: El servidor puede tener varios intermediarios para completar la solicitud.
+> 3. Interfaz uniforme: Se regresan los datos en un formato estandar completo y utilizable.
+> 4. Sin estado: La API debe ser independiente a otras APIS o solicitudes anteriores.
+> 5. Posibilidad de cache: Una respuesta de la API puede ser almacenada en cache.
+> 6. Codigo bajo demanda: La API puede regresar un fragmento de codigo en caso de ser necesario.
 
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/bb07d298-589a-4359-a081-d55b0eeae24d)
 
 ## ¿Que es un API SOAP?
+Protocolo con reglas o estandares de comunicacion rigidas. Por ejemplo:
+> 1. Web Services Security: Especifica medidas de seguridad como los "tokens".
+> 2. Web Services Addressing: Rquiere informacion de enrutamiento como metadatos.
+> 3. WS/ReliableMessaging: Estandariza la gestion de errores.
+> 4. Web Services Description Language: Describe alcance y funcion de servicios web SOAP.
+Normalmente estos mensajes son mas grandes y complejos. Permitiendo solamente formatos XML entre aplicaciones. Ademas que esta requiere que las aplicaciones almacenen el estado entre las solicitudes, aumentando requisitos en ancho de banda y memoria.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8c3eec4-69ad-41e9-90dd-14422d8c1349)
 
 
 ## ¿Que es un Token JWT? ¿Como se compone un token JWT?
@@ -150,3 +167,5 @@ Un servicio es una unidad independiente de una o mas funciones para una tarea es
 - Sergio Darias. (2024, January 19). Retrieved April 23, 2024, from Intelequia website: https://intelequia.com/es/blog/post/cu%C3%A1ndo-usar-bdd-vs-tdd-diferencias-y-casos-de-uso#:~:text=BDD%20(Behavior%20Driven%20Development)%20es,de%20un%20lenguaje%20natural%20compartido.
 - refactoring. (2014). Retrieved April 23, 2024, from Refactoring.guru website: https://refactoring.guru/es/design-patterns/catalog
 - redhat. (2024). Retrieved April 23, 2024, from Redhat.com website: https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture
+- IBM. (2024). Retrieved April 23, 2024, from Ibm.com website: https://www.ibm.com/mx-es/topics/rest-apis
+- AWS. (2023). Retrieved April 23, 2024, from Amazon Web Services, Inc. website: https://aws.amazon.com/es/compare/the-difference-between-soap-rest/
