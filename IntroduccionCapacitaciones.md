@@ -23,6 +23,8 @@ Este es la habilidad de un objeto de realizar una acción de diferentes maneras,
 
 ## Principios SOLID
 
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/140a34a1-248d-4836-860e-943bbd1845a3)
+
 > * S – Single Responsibility Principle (Principio de Responsabilidad Unica)
 > * O – Open/Closed Principle (Principio de Abierto/Cerrado)
 > * L – Liskov Substitution Principle (Principio de Sustitución de Liskov)
