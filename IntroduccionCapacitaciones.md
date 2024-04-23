@@ -23,7 +23,7 @@ Este es la habilidad de un objeto de realizar una acción de diferentes maneras,
 
 ## Principios SOLID
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/140a34a1-248d-4836-860e-943bbd1845a3)
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8baa548d-527d-4571-8fd2-7aea2c00383d)
 
 > * S – Single Responsibility Principle (Principio de Responsabilidad Unica)
 > * O – Open/Closed Principle (Principio de Abierto/Cerrado)
