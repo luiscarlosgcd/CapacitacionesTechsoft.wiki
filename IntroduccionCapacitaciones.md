@@ -87,3 +87,4 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 - xurxodev. (2014). Retrieved April 22, 2024, from Blogspot.com website: https://xurxodeveloper.blogspot.com/2014/01/ddd-la-logica-de-dominio-es-el-corazon.html
 - de, C. (2005, November 10). Desarrollo guiado por pruebas. Retrieved April 23, 2024, from Wikipedia.org website: https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas
 - Jose Ignacio Herranz. (2011, January 17). TDD como metodología de diseño de software. Retrieved April 23, 2024, from Paradigmadigital.com website: https://www.paradigmadigital.com/dev/tdd-como-metodologia-de-diseno-de-software/
+- Sergio Darias. (2024, January 19). Retrieved April 23, 2024, from Intelequia website: https://intelequia.com/es/blog/post/cu%C3%A1ndo-usar-bdd-vs-tdd-diferencias-y-casos-de-uso#:~:text=BDD%20(Behavior%20Driven%20Development)%20es,de%20un%20lenguaje%20natural%20compartido.
