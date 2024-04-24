@@ -157,11 +157,11 @@ Mecanismo para propragar de forma seguridad con una serie de claims o privilegio
 Este es una gran cadena de texto codificada en Base64 dividida en 3 partes. 
 1. Header: Encabezado donde se indica por lo menos el algoritmo y el tipo de token. 
 2. Payload: Donde aparecen los datos de usuario y privilegios, asi como toda la informacion que nos interesa o creamos convenientes.
-3. Signature: Firma que permite verificar si el token es valido. Donde podemos verificar que el remitente es quien dice ser, y que el mensaje no ha sido modificado en elcamino. 
+3. Signature: Firma que permite verificar si el token es valido. Donde podemos verificar que el remitente es quien dice ser, y que el mensaje no ha sido modificado en el camino. 
 
 
 ## ¿Que es Markdown?
-
+Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando caracteres de forma especial. 
 
 ## Comandos Basicos de Git
 
