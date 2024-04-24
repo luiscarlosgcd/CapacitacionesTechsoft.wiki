@@ -183,7 +183,6 @@ Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando c
 
 ## Comandos Basicos de Git
 1. `git init` / `git init [nombre proyecto]`
-
 Crea un repositorio local. Ya sea que si no le pones el nombre se crea en la carpeta situada o con el nombre para crear una carpeta y crearse en ese nuevo directorio.
 
 
