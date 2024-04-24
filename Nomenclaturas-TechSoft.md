@@ -1,6 +1,9 @@
 # Nomenclaturas
 
 
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8f6454fe-3c21-4ab5-af32-6c5027884a44)
+
+
 ## Titulo de proyectos.
 * Nomenclatura: UpperCammelCase/PascalCase
 * Explicacion: BiSoft.<Modulo>.<Capa>
@@ -28,9 +31,3 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 
 ## Entidades (modelos, talvez Dtos)
 * Nomenclatura: UpperCammelCase/PascalCase y singularidad
-
-
-
-
-
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8f6454fe-3c21-4ab5-af32-6c5027884a44)
