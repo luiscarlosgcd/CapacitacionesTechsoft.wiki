@@ -18,7 +18,11 @@ Indica que se puede definir en el espacio de nombres otros elemntos de la clase,
 
 
 ## Internal: 
-Es un **modificador de acceso**. Esto permite que solo se pueda acceder a los tipos o miembros internos dentros de los archivos del mismo ensamblado. POr ejemplo en un windows form el designer y cs para poder trabajar en conjunto.
+Es un **modificador de acceso**. Esto permite que solo se pueda acceder a los tipos o miembros internos dentros de los archivos del mismo ensamblado (assembly); un ensamblado es un archivo ejecutable o una biblioteca de enlace dinamico DLL en .NET . Sin el modificador internal estos si pudieran ser accedidos fuera del ensamblado.  
+¿Por ejemplo en un windows form el designer y cs para poder trabajar en conjunto?.
+
+
+Por ejemplo, podrías tener un conjunto de clases que manejan operaciones específicas de la base de datos internamente dentro de una biblioteca de funciones. Usando el modificador internal, puedes asegurar que estas clases no sean accesibles por otras aplicaciones que usan la biblioteca, manteniendo ocultos y protegidos los detalles de implementación.
 
 
 ## Static: 
