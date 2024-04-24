@@ -256,3 +256,4 @@ Puedes enlistar, crear o borrar ramas.
 - AWS. (2023). Retrieved April 23, 2024, from Amazon Web Services, Inc. website: https://aws.amazon.com/es/compare/the-difference-between-soap-rest/
 - Miguel, L. (2020, January 17). Qué es Json Web Token y cómo funciona. Retrieved April 23, 2024, from OpenWebinars.net website: https://openwebinars.net/blog/que-es-json-web-token-y-como-funciona/
 - Lasso, I. (2013, September 18). Qué es Markdown, para qué sirve y cómo usarlo. Retrieved April 24, 2024, from Genbeta.com website: https://www.genbeta.com/guia-de-inicio/que-es-markdown-para-que-sirve-y-como-usarlo
+- B, G. (2017, April 18). Comandos de GIT Básicos - Guía Completa. Retrieved April 24, 2024, from Tutoriales Hostinger website: https://www.hostinger.mx/tutoriales/comandos-de-git
