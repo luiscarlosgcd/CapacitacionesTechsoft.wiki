@@ -169,22 +169,39 @@ Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando c
 
 
 ## Comandos Basicos de Git
-1. git init / git init [nombre proyecto]
-2. git clone [url  / git clone 
+1. ``git init`` / `git init [nombre proyecto]`
+Crea un repositorio local. Ya sea que si no le pones el nombre se crea en la carpeta situada o con el nombre para crear una carpeta y crearse en ese nuevo directorio.
+2. git clone [url]  / git clone
+Permite copiar un repositorio, este puede ser local o bien en la nube.  
 3. git add [nombre archivo] / git add .
+Agrega uno, algunos o todos los archivos actuales (.) en el area de preparacion (Staging area). 
 4. git commit -m"Initial commit"
+Crea una captura instantanea de los cambios y se guardara en el directorio de git local con el mensaje anexado.
 5. git status
+muestra una "status" de la rama del repositorio actual. Mostrando cuales son los archivos sin guardar o staging area.
 6. git push origin <master>
+Envia los commits a la rama maestra o la que hayas seleccionado.
 8. git pull
+Fusiona todos los cambios que han hecho en el repositorio remoto con tu repositorio local.
 9. git config
+Puede ser utilizado tanto como para modificar, establecer o visualizar la configuracion local (repositorio actual) o global (todos los repositorios). 
 > 1. git config --global 
+> > git config --global user.email alguncorreo@hotmail.com -> estableces tu correo electronico
 > 2. git config --local
 10. git checkout 
-> git checkout <branch name>
-> git checkout -b <branch name>
+Permite crear ramas y o navegar entre ellas.
+> git checkout <branch name> -> navegacion
+> git checkout -b <branch name> -> creacion
 11. git remote
+Permite ver y navegar con los repositorios remotos
+> git remote -v -> muestra repositorios con su URL
+> git remote add origin <remote URL>
 12. git log
+Permite ver el historial de commits del repositorio con ciertos detalles como el SHA-1, autor y fecha de creacion.
 13. git merge
+Fusiona una rama con otra rama activa.
+14. git branch
+Puedes enlistar, crear o borrar ramas. 
 
 
 ## Referencias bibliograficas
