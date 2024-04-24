@@ -4,6 +4,7 @@ En esta WIKI estaremos repasando algunos conceptos de gran importancia como intr
 - Nombre: Luis Carlos Gutiérrez Calderón.
 - Fecha: 21/04/2024
 
+
 ## Principios de Programación Orientada a Objetos
 
 ### ¿Que es?
@@ -49,6 +50,7 @@ Sugiere que una interfaz deberia ser especifica para un tipo de "cliente", en lu
 Recomienda que dependas mayormente de abstracciones, y no de clases concretas; especialmente en modulos de alto nivel.
 
 
+
 ## Arquitectura Orientada a Dominio (DDD)
 Metodologia de diseño de software enfocada en la complejidad de los procesos empresariales, especialmente para sistemas con **alto nivel de modularidad**. Donde coloca el dominio y logica en el centro del proceso de diseño, permitiendo reglejar reglas intrincadas y procesos del dominio empresarial sin necesidad de tener las conexiones a bases de datos.
 Este es reconocido como una arquitectura en capas, donde tipicamente se incluye: 
@@ -59,6 +61,8 @@ Este es reconocido como una arquitectura en capas, donde tipicamente se incluye:
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9a6b35d3-86ff-4019-90bf-b3f8549e5e34)
 
+
+
 ## Arquitectura Orientada a Pruebas (TDD)
 
 Metodologia con la finalidad de resolver la calidad del codigo y reducir problemas fomentando que los desarrolladores piensen como queiren que funcione su codigo antes de escribirlo. Este enfatiza el uso de pruebas unitarias y creacion de pruebas automatizadas antes de escribir el codigo a implementar (refactorizar). Los siguientes son los pasos para llevar a cabo esta practica.
@@ -68,6 +72,7 @@ Puesto que el codigo para la nueva funcionalidad aun no ha sido implementado, es
 - Refactorizar: Mejorar y optimizar el codigo sin alterar su funcionalidad, eliminando redundancias, mejorando la legibilidad y la eficiencia. 
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/7cdc5fb7-9211-4ada-b71f-54f7b05159e4)
+
 
 
 ## Arquitectura Orientada a Comportamiento (BDD)
@@ -81,6 +86,7 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/014618f1-750d-4cff-b548-afe15e9c20fb)
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/aba36c74-8cc4-4a06-b5a4-2a68db819f57)
+
 
 
 ## Tipos de Patrones de Diseño
@@ -121,11 +127,14 @@ Este patron es utilizado para desarrollar interfaces de manera ordenada y modula
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8220aa8-32ee-470a-8491-6c0b55478f6c)
 
 
+
 ## ¿Que es Arquitectura Orientada a los Servicios (SOA)?
 Tipo de diseño de software que permite reutilizar los elementos debido a las interfaces de servicios que se comunican a traves de la red con un lenguaje comun. 
 Un servicio es una unidad independiente de una o mas funciones para una tarea especifica.Es decir que integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/ecfd0fc9-e786-47d8-b758-349f7da65695)
+
+
 
 ## ¿Que es un API REST
 Solucitudes HTTP para realizar funciones tipo CRUD (Create, Remove, Update y Delete) como intercambio de datos. 
@@ -139,6 +148,8 @@ REST es una arquitectura de software que impone como debe de funcionar una API c
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/57bd5899-cd59-47da-8a12-ece2ab3ac505)
 
+
+
 ## ¿Que es un API SOAP?
 Protocolo con reglas o estandares de comunicacion rigidas. Por ejemplo:
 > 1. Web Services Security: Especifica medidas de seguridad como los "tokens".
@@ -148,6 +159,7 @@ Protocolo con reglas o estandares de comunicacion rigidas. Por ejemplo:
 Normalmente estos mensajes son mas grandes y complejos. Permitiendo solamente formatos XML entre aplicaciones. Ademas que esta requiere que las aplicaciones almacenen el estado entre las solicitudes, aumentando requisitos en ancho de banda y memoria.
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/a8c3eec4-69ad-41e9-90dd-14422d8c1349)
+
 
 
 ## Token JWT
@@ -162,6 +174,7 @@ Este es una gran cadena de texto codificada en Base64 dividida en 3 partes.
 3. Signature: Firma que permite verificar si el token es valido. Donde podemos verificar que el remitente es quien dice ser, y que el mensaje no ha sido modificado en el camino. 
 
 
+
 ## ¿Que es Markdown?
 Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando caracteres de forma especial. Pensado especialmente para trabajar en la web con mayor rapidez y sencillez sin necesidad de trabajar con HTML.
 
@@ -170,6 +183,8 @@ Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando c
 
 ## Comandos Basicos de Git
 1. `git init` / `git init [nombre proyecto]`
+
+
 Crea un repositorio local. Ya sea que si no le pones el nombre se crea en la carpeta situada o con el nombre para crear una carpeta y crearse en ese nuevo directorio.
 2. `git clone [url]`  / `git clone`
 Permite copiar un repositorio, este puede ser local o bien en la nube.  
@@ -202,6 +217,7 @@ Permite ver el historial de commits del repositorio con ciertos detalles como el
 Fusiona una rama con otra rama activa.
 14. `git branch`
 Puedes enlistar, crear o borrar ramas. 
+
 
 
 ## Referencias bibliograficas
