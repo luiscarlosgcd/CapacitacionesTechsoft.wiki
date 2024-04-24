@@ -8,7 +8,7 @@ En esta WIKI estaremos repasando algunos conceptos de gran importancia como intr
 ## Principios de Programación Orientada a Objetos
 
 ### ¿Que es?
-La programacion orientada a objetos es un paradigma encargado de la creacion de objetos y su interaccion para resolver problemas en el software. Estos objetos representan entidades que permiten que el codigo tenga mayor flexibilidad y facilidad de mantenimiento mediante la **encapsulacion, la herencia, abstraccion y el polimorfismo** para resolver problemas de manera mas efectiva y eficiente.
+Paradigma encargado de la creacion de objetos y su interaccion para resolver problemas en el software. Estos objetos representan entidades que permiten que el codigo tenga mayor flexibilidad y facilidad de mantenimiento mediante la **encapsulacion, la herencia, abstraccion y el polimorfismo** para resolver problemas de manera mas efectiva y eficiente.
 
 ### Encapsulacion
 Principio que permite dar un **nivel de proteccion**(publico, privado o protegido) a tus objetos. De esta manera no puedes acceder o modificar a estos mas que atraves de algun **metodo** publico y seguro.
