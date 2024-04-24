@@ -7,7 +7,8 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 
 
 ## Partial:
-* Declaracion de una clase entre archivos independiente permite trabajar en ella en varios lugares a la vez.
+Declaracion de una clase entre archivos independiente permite trabajar en ella en varios lugares a la vez.
+
 Indica que se puede definir en el espacio de nombres otros elemntos de la clase, estructura o interfaz.
 
 
