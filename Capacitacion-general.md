@@ -6,8 +6,60 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/12a9a2b1-8227-40c8-812f-215361bd5789)
 
 
+## Partial:
+* Declaracion de una clase entre archivos independiente permite trabajar en ella en varios lugares a la vez.
+Indica que se puede definir en el espacio de nombres otros elemntos de la clase, estructura o interfaz.
+
+
+## Internal: 
+Es un **modificador de acceso**. Esto permite que solo se pueda acceder a los tipos o miembros internos dentros de los archivos del mismo ensamblado. POr ejemplo en un windows form el designer y cs para poder trabajar en conjunto.
+
+
+## Static: 
+"Asociado con un tipo en lugar de cualquier instancia del tipo"
+Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Dominio de aplicación) ya sea que tenga 0 instancias o un millón; **no necesita una instancia** para acceder a un miembro estático, etc. No necesita y no puede instanciar y usar dicha funcion. Debes trabajar con la clase y su funcion estatica. Por tanto no puedes trabajar con v**alores asignados en los atributos** de un objeto (no puedes trabajar con this). > > Por ejemplo:
+> Sin static:
+> public class Persona{
+>    public string Nombre {get;set;}
+>    public string Apellido {get;set;}
+
+>    public string getFullName()
+>    {
+>        return $"{this.Apellido}, {this.Nombre}";
+>    }
+
+> }
+
+> Persona p1 = new Persona();
+> p1.Nombre = "Andres";
+> p1.Apellido = "Lopez";
+> textbox1.Text = p1.getFullName();
+
+> con static:
+> public class Persona
+> {
+>    public string Nombre {get;set;}
+>    public string Apellido {get;set;}
+
+>    public static string getFullName(Persona p)
+>    {
+>        return $"{p.Apellido}, {p.Nombre}";
+>    }
+
+> }
+
+> Persona p1 = new Persona();
+> p1.Nombre = "Andres";
+> p1.Apellido = "Lopez";
+> textbox1.Text = Persona.getFullName(p1);
+
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
+* Override: Sobreescribe una funcion. Funciones que ya existen pero se desea cambiar la funcionalidad. 
 * KISS (KEEP IT SIMPLE, STUPID)
 * DRY (DONT REPEAT YOURSELF)
 * YAGNI (YOU AINT GONNA NEED IT)
+
+
+## Referencias bibliograficas:
+* BillWagner. (2024, March 17). Clases y métodos parciales: Guía de programación de C# - C#. Retrieved April 24, 2024, from Microsoft.com website: https://learn.microsoft.com/es-es/dotnet/csharp/programming-guide/classes-and-structs/partial-classes-and-methods
