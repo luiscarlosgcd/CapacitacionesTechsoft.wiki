@@ -1,0 +1,36 @@
+# Nomenclaturas
+
+
+## Titulo de proyectos.
+* Nomenclatura: UpperCammelCase/PascalCase
+* Explicacion: BiSoft.<Modulo>.<Capa>
+* Ejemplo: BiSoft.Consultorio.Presentacion
+
+> Modulo: Hace referencia a que es, por ejemplo Ventas, Consultorio, etc.
+> Capa: Que capa es. Por ejemplo Dominio, Aplicacion, Presentacion, etc.
+
+<img width="485" alt="image" src="https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/3ba72a94-0d31-451f-bdad-a0bd504b33db">
+<img width="489" alt="image" src="https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/195c2baf-5e30-455f-8f6d-ba210b92e8f0">
+
+## Controles
+Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
+* Nomenclatura: Hungara.
+* Explicacion: <prefijo><Funcion>
+* Ejemplo: btnGuardar
+
+> Hungara: Practica donde agregar prefijos a los nombres de variables 
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/d88c4558-aa00-4e98-8a2a-43b0fe5b439f)
+
+## APIs
+* Nomenclatura: KebabCase
+* Explicacion: api-<funcion> (no estoy seguro, mejor confirma)
+
+## Entidades (modelos, talvez Dtos)
+* Nomenclatura: UpperCammelCase/PascalCase y singularidad
+
+
+
+
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/8f6454fe-3c21-4ab5-af32-6c5027884a44)
