@@ -17,7 +17,11 @@ Es un **modificador de acceso**. Esto permite que solo se pueda acceder a los ti
 
 ## Static: 
 "Asociado con un tipo en lugar de cualquier instancia del tipo"
-Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Dominio de aplicación) ya sea que tenga 0 instancias o un millón; **no necesita una instancia** para acceder a un miembro estático, etc. No necesita y no puede instanciar y usar dicha funcion. Debes trabajar con la clase y su funcion estatica. Por tanto no puedes trabajar con v**alores asignados en los atributos** de un objeto (no puedes trabajar con this). > > Por ejemplo:
+Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Dominio de aplicación) ya sea que tenga 0 instancias o un millón; **no necesita una instancia** para acceder a un miembro estático, etc. No necesita y no puede instanciar y usar dicha funcion. Debes trabajar con la clase y su funcion estatica. Por tanto no puedes trabajar con valores asignados en los atributos** de un objeto (no puedes trabajar con this).
+
+> Por ejemplo:
+
+
 > Sin static:
 > public class Persona{
 >    public string Nombre {get;set;}
