@@ -21,7 +21,7 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Explicacion: <prefijo><Funcion>
 * Ejemplo: btnGuardar
 
-> Hungara: Practica donde agregar prefijos a los nombres de variables 
+> Hungara: Practica donde se agregan prefijos a los nombres de variables 
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/d88c4558-aa00-4e98-8a2a-43b0fe5b439f)
 
