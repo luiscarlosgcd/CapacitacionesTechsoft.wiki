@@ -8,6 +8,6 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
-* KISS (KEEP IT SIMPLE, STUPID
+* KISS (KEEP IT SIMPLE, STUPID)
 * DRY (DONT REPEAT YOURSELF)
 * YAGNI (YOU AINT GONNA NEED IT)
