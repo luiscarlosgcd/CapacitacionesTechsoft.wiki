@@ -1,10 +1,15 @@
-# Capacitacion 23/04/2024
+# Capacitacion 22/04/2024
 
-## Metodos y clases genericas
-Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite aplazar la especificacion de uno o varios parametros hasta inicializar la clase o metodo en cuestion. Se trabaja con el valor de tipo "<T>" el cual puede representar cualquier tipo de dato deseado. Aqui anexo un sencillo ejemplo para mostrar su flexibilidad.
+## Diferencias entre .NET
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/12a9a2b1-8227-40c8-812f-215361bd5789)
+1. .NET Framework
+Este dejo de tener actualizaciones despues de 4.8.1. Se continua con .NET CORE
 
+2. .NET CORE / .NET CORE Framework 
+Actualmente si alguien dice .NET CORE 5 para arriba es inecesario pues ya solo es de NET CORE la actualizaciones. Entonces se puede decir por ejemplo .NET Framework 6 y entender que estamos hablando de NET CORE. 
+
+3. .NET Estandar
+Es un intermediario para que ambas versiones nuevas de .NET CORE y viejas de .NET sean compatibles
 
 ## Partial:
 Declaracion de una clase entre archivos independiente permite trabajar en ella en varios lugares a la vez.
@@ -57,6 +62,16 @@ Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Domi
 > p1.Nombre = "Andres";
 > p1.Apellido = "Lopez";
 > textbox1.Text = Persona.getFullName(p1);
+
+
+# Capacitacion 23/04/2024
+
+## Metodos y clases genericas
+Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite aplazar la especificacion de uno o varios parametros hasta inicializar la clase o metodo en cuestion. Se trabaja con el valor de tipo "<T>" el cual puede representar cualquier tipo de dato deseado. Aqui anexo un sencillo ejemplo para mostrar su flexibilidad.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/12a9a2b1-8227-40c8-812f-215361bd5789)
+
+## Entity framework con store procedures
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
