@@ -68,3 +68,5 @@ Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Domi
 
 ## Referencias bibliograficas:
 * BillWagner. (2024, March 17). Clases y métodos parciales: Guía de programación de C# - C#. Retrieved April 24, 2024, from Microsoft.com website: https://learn.microsoft.com/es-es/dotnet/csharp/programming-guide/classes-and-structs/partial-classes-and-methods
+* Jon Skeet. (2018, April 3). static? que es? y para que sirve? Retrieved April 24, 2024, from Stack Overflow en español website: https://es.stackoverflow.com/questions/152642/static-que-es-y-para-que-sirve
+* Leandro Tuttini. (2018, April 3). static? que es? y para que sirve? Retrieved April 24, 2024, from Stack Overflow en español website: https://es.stackoverflow.com/questions/152642/static-que-es-y-para-que-sirve
