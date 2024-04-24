@@ -244,6 +244,7 @@ Puedes enlistar, crear o borrar ramas.
 
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
+- BitBoss. (2021). Programación Orientada a Objetos (POO): Abstracción, Encapsulamiento, Herencia, Polimorfismo [YouTube Video]. Retrieved from https://www.youtube.com/watch?v=SI7O81GMG2A
 - María José Martín. (2018, November 21). SOLID: los 5 principios que te ayudarán a desarrollar software de calidad. Retrieved April 22, 2024, from Profile Software Services website: https://profile.es/blog/principios-solid-desarrollo-software-calidad/
 - xurxodev. (2014). Retrieved April 22, 2024, from Blogspot.com website: https://xurxodeveloper.blogspot.com/2014/01/ddd-la-logica-de-dominio-es-el-corazon.html
 - de, C. (2005, November 10). Desarrollo guiado por pruebas. Retrieved April 23, 2024, from Wikipedia.org website: https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas
