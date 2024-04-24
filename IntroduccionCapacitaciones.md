@@ -137,7 +137,7 @@ REST es una arquitectura de software que impone como debe de funcionar una API c
 > 5. Posibilidad de cache: Una respuesta de la API puede ser almacenada en cache.
 > 6. Codigo bajo demanda: La API puede regresar un fragmento de codigo en caso de ser necesario.
 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/bb07d298-589a-4359-a081-d55b0eeae24d)
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/57bd5899-cd59-47da-8a12-ece2ab3ac505)
 
 ## ¿Que es un API SOAP?
 Protocolo con reglas o estandares de comunicacion rigidas. Por ejemplo:
@@ -155,6 +155,8 @@ Normalmente estos mensajes son mas grandes y complejos. Permitiendo solamente fo
 ### ¿Que es un token?
 Mecanismo para propragar de forma seguridad con una serie de claims o privilegios; codificados en objetos de tipo JSON, incrustados dentro del payload o cuerpo del mensaje.
 Este es una gran cadena de texto codificada en Base64 dividida en 3 partes. 
+
+### ¿Como se compone un token JWT?
 1. Header: Encabezado donde se indica por lo menos el algoritmo y el tipo de token. 
 2. Payload: Donde aparecen los datos de usuario y privilegios, asi como toda la informacion que nos interesa o creamos convenientes.
 3. Signature: Firma que permite verificar si el token es valido. Donde podemos verificar que el remitente es quien dice ser, y que el mensaje no ha sido modificado en el camino. 
@@ -167,6 +169,23 @@ Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando c
 
 
 ## Comandos Basicos de Git
+1. git init / git init [nombre proyecto]
+2. git clone [url  / git clone 
+3. git add [nombre archivo] / git add .
+4. git commit -m"Initial commit"
+5. git status
+6. git push origin <master>
+8. git pull
+9. git config
+> 1. git config --global 
+> 2. git config --local
+10. git checkout 
+> git checkout <branch name>
+> git checkout -b <branch name>
+11. git remote
+12. git log
+13. git merge
+
 
 ## Referencias bibliograficas
 - iammalf. (2022, October 29). Los 4 principios fundamentales de la programación orientada a objetos (POO). Retrieved April 22, 2024, from Diseño de Paginas Web Cusco website: https://webdesigncusco.com/los-4-principios-fundamentales-de-la-programacion-orientada-a-objetos-poo/
@@ -180,3 +199,4 @@ Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando c
 - IBM. (2024). Retrieved April 23, 2024, from Ibm.com website: https://www.ibm.com/mx-es/topics/rest-apis
 - AWS. (2023). Retrieved April 23, 2024, from Amazon Web Services, Inc. website: https://aws.amazon.com/es/compare/the-difference-between-soap-rest/
 - Miguel, L. (2020, January 17). Qué es Json Web Token y cómo funciona. Retrieved April 23, 2024, from OpenWebinars.net website: https://openwebinars.net/blog/que-es-json-web-token-y-como-funciona/
+- Lasso, I. (2013, September 18). Qué es Markdown, para qué sirve y cómo usarlo. Retrieved April 24, 2024, from Genbeta.com website: https://www.genbeta.com/guia-de-inicio/que-es-markdown-para-que-sirve-y-como-usarlo
