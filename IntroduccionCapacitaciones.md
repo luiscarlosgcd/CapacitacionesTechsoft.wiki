@@ -161,7 +161,10 @@ Este es una gran cadena de texto codificada en Base64 dividida en 3 partes.
 
 
 ## ¿Que es Markdown?
-Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando caracteres de forma especial. 
+Lenguaje de marcado que facilita la aplicacion de formato a un texto empleando caracteres de forma especial. Pensado especialmente para trabajar en la web con mayor rapidez y sencillez sin necesidad de trabajar con HTML.
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/4a08a460-9012-4ee4-b036-486f3150a1d5)
+
 
 ## Comandos Basicos de Git
 
