@@ -26,8 +26,8 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/d88c4558-aa00-4e98-8a2a-43b0fe5b439f)
 
 ## APIs
-* Nomenclatura: KebabCase
-* Explicacion: api-<funcion> (no estoy seguro, mejor confirma)
+* Nomenclatura: kebab-case
+* Explicacion: api-funcion (no estoy seguro, mejor confirma)
 
 ## Entidades (modelos, talvez Dtos)
 * Nomenclatura: UpperCammelCase/PascalCase y singularidad
