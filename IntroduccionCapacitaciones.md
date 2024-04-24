@@ -142,7 +142,7 @@ REST es una arquitectura de software que impone como debe de funcionar una API c
 > 1. Arquitectura cliente-servidor: remitente y receptor son independientes entre si en lo que respecta de tecnologias o plataformas.
 > 2. En capas: El servidor puede tener varios intermediarios para completar la solicitud.
 > 3. Interfaz uniforme: Se regresan los datos en un formato estandar completo y utilizable.
-> 4. Sin estado: La API debe ser independiente a otras APIS o solicitudes anteriores.
+> 4. Sin estado: La API debe ser independiente a otras APIs o solicitudes anteriores.
 > 5. Posibilidad de cache: Una respuesta de la API puede ser almacenada en cache.
 > 6. Codigo bajo demanda: La API puede regresar un fragmento de codigo en caso de ser necesario.
 
