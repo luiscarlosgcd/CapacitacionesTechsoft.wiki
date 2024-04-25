@@ -91,39 +91,8 @@ Microsoft.EntityFrameworkCore.Tools
 * Otra carpeta llamada "Context" o "Contexto" para añadir nuestro conexto y heredarlo de "DbContext" para ahi llamar como sera la base de datos con el modeling ademas de modificar la configuracion. Como la siguiente.
 Por ejemplo: 
 
-`namespace BISoft.Consultorio.Presentacion.Contexto`
-`{`
-    `public class CitasMedicasDbContext : DbContext`
-    `{`
-        `public DbSet<Cliente> Clientes { get; set; }`
-        `public DbSet<Doctor> Doctores { get; set; }`
-
-        `protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)`
-        `{`
-            `if (!optionsBuilder.IsConfigured)`
-            `{`
-                `optionsBuilder.UseSqlite("Data Source=BDCitasMedicas.db");`
-            `}`
-        `}`
-
-        `protected override void OnModelCreating(ModelBuilder modelBuilder)`
-        `{`
-            `modelBuilder.Entity<Cliente>().ToTable("Clientes");`
-            `modelBuilder.Entity<Cliente>(entity =>`
-            `{`
-                `entity.HasKey(e => e.Id);`
-            `});`
-
-            `modelBuilder.Entity<Doctor>().ToTable("Doctores");`
-            `modelBuilder.Entity<Doctor>(entity =>`
-            `{`
-                `entity.HasKey(e => e.Id);`
-            `});`
-
-            `base.OnModelCreating(modelBuilder);`
-        `}`
-    `}`
-`}`
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/11aeafca-cd73-47f3-ad17-aef5a65f5cfc)
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9e0a5392-42be-4c46-af31-9c973821abec)
 
 * Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes"
 1. Enable migrations (creo que ya no funciona)
