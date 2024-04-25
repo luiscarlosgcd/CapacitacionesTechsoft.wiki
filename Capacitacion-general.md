@@ -96,8 +96,17 @@ Por ejemplo:
 
 * Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes"
 1. `Enable migrations` (creo que ya no funciona)
-2. `Add-Migration` <nombre para base de datos>
+2. `Add-Migration` [nombre para base de datos]
 3. `Update-Database`
+
+Para actualizar una clase o algo asi y volverlo a meter en la base de datos recomiendo:
+1. Eliminar el contenido o la carpeta de migracion que se hizo en automatico a menos que hayas hecho una configuracion, esa se quedaria nomas.
+2. Eliminar la base de datos vieja (opcional)
+3. Remove-Migration
+3. Enable Migrations (no se si asi es exactamente)
+4. Add-Migration [nomrbe para base de datos]
+4. Update-Database
+
 * Gund, J. (2023). Code First Migrations in Entity Framework. Retrieved April 25, 2024, from C-sharpcorner.com website: https://www.c-sharpcorner.com/UploadFile/26b237/code-first-migrations-in-entity-framework/
 
 
