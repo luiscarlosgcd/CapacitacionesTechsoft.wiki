@@ -31,7 +31,6 @@ Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Domi
 
 > Por ejemplo:
 
-
 > Sin static:
 > public class Persona{
 >    public string Nombre {get;set;}
@@ -76,6 +75,60 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/12a9a2b1-8227-40c8-812f-215361bd5789)
 
 ## Entity framework con store procedures
+Pendiente
+
+# Capacitacion 24/04/2024
+
+## CODE FIRST -- Windows form & Entity framework Sqlite
+
+### Nuggets necesarios (van algo asi los nombres):
+Microsoft.EntityFrameworkCore 
+Microsoft.EntityFrameworkCore.SQLite
+Microsoft.EntityFrameworkCore.Tools
+
+### Tenemos que crear nuestros modelos. 
+* Posiblemente en una carpeta "Models" o "Modelos" con las clases de nuestros modelos. Seran las tablas que se crearan en la la nueva base de datos.
+* Otra carpeta llamada "Context" o "Contexto" para añadir nuestro conexto y heredarlo de "DbContext" para ahi llamar como sera la base de datos con el modeling ademas de modificar la configuracion. Como la siguiente.
+Por ejemplo: 
+
+`namespace BISoft.Consultorio.Presentacion.Contexto`
+`{`
+    `public class CitasMedicasDbContext : DbContext`
+    `{`
+        `public DbSet<Cliente> Clientes { get; set; }`
+        `public DbSet<Doctor> Doctores { get; set; }`
+
+        `protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)`
+        `{`
+            `if (!optionsBuilder.IsConfigured)`
+            `{`
+                `optionsBuilder.UseSqlite("Data Source=BDCitasMedicas.db");`
+            `}`
+        `}`
+
+        `protected override void OnModelCreating(ModelBuilder modelBuilder)`
+        `{`
+            `modelBuilder.Entity<Cliente>().ToTable("Clientes");`
+            `modelBuilder.Entity<Cliente>(entity =>`
+            `{`
+                `entity.HasKey(e => e.Id);`
+            `});`
+
+            `modelBuilder.Entity<Doctor>().ToTable("Doctores");`
+            `modelBuilder.Entity<Doctor>(entity =>`
+            `{`
+                `entity.HasKey(e => e.Id);`
+            `});`
+
+            `base.OnModelCreating(modelBuilder);`
+        `}`
+    `}`
+`}`
+
+* Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes"
+1. Enable migrations (creo que ya no funciona)
+2. `Add-Migration` <nombre para base de datos>
+3. `Update-Database`
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
@@ -83,10 +136,6 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 * KISS (KEEP IT SIMPLE, STUPID)
 * DRY (DONT REPEAT YOURSELF)
 * YAGNI (YOU AINT GONNA NEED IT)
-
-# Capacitacion 24/04/2024
-
-## SQLite y su instalacion con Entity Framework
 
 
 
