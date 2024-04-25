@@ -30,6 +30,9 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 ## Entidades (modelos, tal vez Dtos)
 * Nomenclatura: PascalCase con singularidad
 
+### Variables de Modelos
+* Nomenclatura: PascalCase con singularidad o pluralidad depende si estamos poniendo una lista o no
+
 ## Git
 
 ### Commits
