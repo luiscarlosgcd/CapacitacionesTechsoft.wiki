@@ -6,7 +6,7 @@
 
 ## Titulo de proyectos.
 * Nomenclatura: PascalCase
-* Explicacion: BiSoft.<Modulo>.<Capa>
+* Explicacion: "BiSoft.<Modulo>.<Capa>"
 * Ejemplo: BiSoft.Consultorio.Presentacion
 
 > Modulo: Hace referencia a que es, por ejemplo Ventas, Consultorio, etc.
