@@ -5,7 +5,7 @@
 
 
 ## Titulo de proyectos.
-* Nomenclatura: UpperCammelCase/PascalCase
+* Nomenclatura: PascalCase
 * Explicacion: BiSoft.<Modulo>.<Capa>
 * Ejemplo: BiSoft.Consultorio.Presentacion
 
@@ -29,8 +29,8 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Nomenclatura: kebab-case
 * Explicacion: api-funcion (no estoy seguro, mejor confirma)
 
-## Entidades (modelos, talvez Dtos)
-* Nomenclatura: UpperCammelCase/PascalCase y singularidad
+## Entidades (modelos, tal vez Dtos)
+* Nomenclatura: PascalCase con singularidad
 
 ## Git
 
@@ -41,4 +41,11 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 ## Encarpetado de archivos.
 * Explicacion: Los conceptos de programacion suelen agregarse en ingles para no hacer confuciones con otros terminos comunes utilizados en otras areas.
 * Ejemplo: Para las carpeta de Repositorio se agrega como "Repository" asi como el llamado de archivos como "ClientesRepository" o "Repository" para el repositorio generico o base. Pues repositorio se puede confundir a un almacen. 
-*
+
+## Archivos
+* Explicacion: PascalCase
+* Ejemplo: ClientesController.cs, ClientesRepository.cs, Clientes.cs, Clientes.cs, etc.
+
+
+## Notas
+* UpperCamelCase y PascalCase es lo mismo. 
