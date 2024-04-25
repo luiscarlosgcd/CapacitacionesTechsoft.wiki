@@ -31,3 +31,14 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 
 ## Entidades (modelos, talvez Dtos)
 * Nomenclatura: UpperCammelCase/PascalCase y singularidad
+
+## Git
+
+### Commits
+* Explicacion: <Verbo en ingles>(<Modulo que se modifico>):Verbo en presente, tercera persona del singular en presente + <lo demas>
+* Ejemplo: Modify(Presentacion): Refactoriza las funciones para GuardarCliente y GuardarDoctor.
+
+## Encarpetado de archivos.
+* Explicacion: Los conceptos de programacion suelen agregarse en ingles para no hacer confuciones con otros terminos comunes utilizados en otras areas.
+* Ejemplo: Para las carpeta de Repositorio se agrega como "Repository" asi como el llamado de archivos como "ClientesRepository" o "Repository" para el repositorio generico o base. Pues repositorio se puede confundir a un almacen. 
+*
