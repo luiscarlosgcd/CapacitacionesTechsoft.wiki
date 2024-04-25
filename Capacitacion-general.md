@@ -95,9 +95,11 @@ Por ejemplo:
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9e0a5392-42be-4c46-af31-9c973821abec)
 
 * Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes"
-1. Enable migrations (creo que ya no funciona)
+1. `Enable migrations` (creo que ya no funciona)
 2. `Add-Migration` <nombre para base de datos>
 3. `Update-Database`
+* Gund, J. (2023). Code First Migrations in Entity Framework. Retrieved April 25, 2024, from C-sharpcorner.com website: https://www.c-sharpcorner.com/UploadFile/26b237/code-first-migrations-in-entity-framework/
+
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
