@@ -84,6 +84,11 @@ Especiales para la reutilizacion de codigo, este tipo de "dato generico" permite
 * DRY (DONT REPEAT YOURSELF)
 * YAGNI (YOU AINT GONNA NEED IT)
 
+# Capacitacion 24/04/2024
+
+## SQLite y su instalacion con Entity Framework
+
+
 
 ## Referencias bibliograficas:
 * BillWagner. (2024, March 17). Clases y métodos parciales: Guía de programación de C# - C#. Retrieved April 24, 2024, from Microsoft.com website: https://learn.microsoft.com/es-es/dotnet/csharp/programming-guide/classes-and-structs/partial-classes-and-methods
