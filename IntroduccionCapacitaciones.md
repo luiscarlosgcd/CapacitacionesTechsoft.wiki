@@ -90,15 +90,19 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 
 
 ## Tipos de Patrones de Diseño
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/5d2fb784-e8b0-40ec-a5d8-89a5a14e60b4)
+
 Son soluciones habituales a problemas comunes en el diseño de software. Cada patron es una guia para la solucion de un problema en especifico.
 1. Patrones creacionales
 > - Metodo de Fabrica: Creacion de objetos sin especificar la clase exacta del objeto que sera creado
+
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/082a5eb7-0f2a-4f61-8c59-ee2adfed788d)
+
 > > Es decir que esta debera contar con:
 > > * Clase creadora: **Declara** el metodo fabrica. Sus subclases deberan devolver una clase del objeto Producto, Ella solo tiene que devolver la interfaz de los productos. Es una clase base.
 > > * Clase creadora concreta: Subclase de clase creadora. Sobreescriben la clase creadora para poder devolver un tipo de producto especifico (A). 
 > > * Interfaz producto: Este es la **interfaz **de los productos concretos donde se claran todos los metodos en comun que deberan utilizar. 
 > > * Producto concreto: Este debera ser una clase que se implementa de la interfaz producto. Configurando las funciones declaradas en la interfaz de acuerdo a su necesidad. 
-![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/082a5eb7-0f2a-4f61-8c59-ee2adfed788d)
 > - Fabrica abstracta: Interfaz para crear familias de objetos relacionados sin especificar sus clases concretas.
 > - Contructor: Separa la construcción de un objeto complejo de su representación, permitiendo el mismo proceso de construcción para crear diferentes representaciones.
 > - Prototipo:  Permite copiar objetos existentes sin hacer el código dependiente de sus clases (DRY).
