@@ -93,10 +93,18 @@ Metodologia agil con la finalidad de mejorar la comunicacion entre todo el equip
 Son soluciones habituales a problemas comunes en el diseño de software. Cada patron es una guia para la solucion de un problema en especifico.
 1. Patrones creacionales
 > - Metodo de Fabrica: Creacion de objetos sin especificar la clase exacta del objeto que sera creado
+> > Es decir que esta debera contar con:
+> > * Clase creadora: **Declara** el metodo fabrica. Sus subclases deberan devolver una clase del objeto Producto, Ella solo tiene que devolver la interfaz de los productos. Es una clase base.
+> > * Clase creadora concreta: Subclase de clase creadora. Sobreescriben la clase creadora para poder devolver un tipo de producto especifico (A). 
+> > * Interfaz producto: Este es la **interfaz **de los productos concretos donde se claran todos los metodos en comun que deberan utilizar. 
+> > * Producto concreto: Este debera ser una clase que se implementa de la interfaz producto. Configurando las funciones declaradas en la interfaz de acuerdo a su necesidad. 
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/082a5eb7-0f2a-4f61-8c59-ee2adfed788d)
 > - Fabrica abstracta: Interfaz para crear familias de objetos relacionados sin especificar sus clases concretas.
 > - Contructor: Separa la construcción de un objeto complejo de su representación, permitiendo el mismo proceso de construcción para crear diferentes representaciones.
 > - Prototipo:  Permite copiar objetos existentes sin hacer el código dependiente de sus clases (DRY).
-> - Unico: Asegura que una clase solo tenga una instancia y proporciona un punto de acceso global a ella.
+> - Singleton: Asegura que una clase solo tenga una instancia y proporciona un punto de acceso global a ella. Esta debe estar oculta del codigo cliente.
+![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/1efc0918-1462-4d21-8c0b-9147a3b05336)
+
 2. Patrones estructurales
 > - Adaptador: Permite que interfaces incompatibles colaboren.
 > - Puente: Desacopla una abstracción de su implementación para que las dos puedan variar independientemente.
