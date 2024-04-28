@@ -2,7 +2,7 @@
 Estructura:
 * Aplicacion (1 Capa?)
 > * Contexto
-> * Fabricas: /ClientesContextFabrick.cs - Private context?
+> * Fabricas: /ClientesContextFabrick.cs - Private context? (Utilizamos las interfaces y sus herencias)
 > * Repositorio
 * Dominio (1 capa)
 > * Contratos (Reglas del negocio/proyecto) - Interfaces - abstracciones
