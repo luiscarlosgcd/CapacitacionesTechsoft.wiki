@@ -47,13 +47,13 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Ejemplo: Modify(Presentacion): Refactoriza las funciones para GuardarCliente y GuardarDoctor.
 
 ## Encarpetado de archivos.
-* Explicacion: Se agregan en español me parece
-* Ejemplo: En la arquitectura de repositorio su carpeta se llama "repositorio".
+* Explicacion: Se agregan en español normalmente
+* Ejemplo: En la arquitectura dd los repositorio su carpeta se llama "repositorio" o "servicio".
 
 ## Archivos
 * Nomenclatura: PascalCase.
 * Explicacion: Los conceptos de programacion suelen agregarse en ingles para no hacer confuciones con otros terminos comunes utilizados en otras areas.
-* Ejemplo: ClientesController.cs, ClientesRepository.cs, Clientes.cs, Clientes.cs, etc.
+* Ejemplo: ClientesController.cs, ClientesRepository.cs, Clientes.cs, ClienteService.cs, etc.
 
 
 ## Notas
