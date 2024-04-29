@@ -8,10 +8,10 @@ Estructura:
 > * Contratos (Reglas del negocio/proyecto) - Interfaces - abstracciones
 > * Entidades (Otras veces llamados Models, Modelos o Dtos
 > * Guard (Validaciones)
-* Presentacion (1 capa)
+* Presentacion (1 capa o mas. Depende de que presentaciones quieres para su aplicacion, un windows form, una consola, pagina, 2 windows forms,  Etc)
 > * Forms
 > * Migracion
-* Infraestructura (Tantos como sean necesarios)
+* Infraestructura (1 capa o mas. Depende de que infraestructuras tendra tu proyecto como bd o cache. Por ejemplo una para guardar en sql server, otra para sqlite, mysql, etc)
 
 
 
