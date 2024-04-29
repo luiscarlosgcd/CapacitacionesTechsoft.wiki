@@ -3,7 +3,7 @@ Estructura:
 * Aplicacion (1)
 > * Fabricas/: /ClientesContextFabrick.cs - Private context? (Utilizamos las interfaces y sus herencias)
 > * Servicios/ Especifica que proyecto de "infraestructura" se debera **aplicar**
-* Dominio (1)
+* Dominio (1) (Puedes usar una biblioteca de clases .net standard)
 > * Contratos/ (Reglas del negocio/proyecto) - Interfaces - abstracciones - Como IClientesRepository
 > * Entidades/ (Otras veces llamados Models, Modelos o Dtos
 > * Guard/ (Validaciones)
