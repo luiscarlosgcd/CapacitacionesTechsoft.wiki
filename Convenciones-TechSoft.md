@@ -26,6 +26,7 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 
 ## Variables
 * Nomenclatura: camelCase
+* Excepciones: En algunas definiciones de importancia como "Context"
 
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/d88c4558-aa00-4e98-8a2a-43b0fe5b439f)
 
