@@ -94,7 +94,7 @@ Por ejemplo:
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/11aeafca-cd73-47f3-ad17-aef5a65f5cfc)
 ![image](https://github.com/luiscarlosgcd/CapacitacionesTechsoft/assets/107891064/9e0a5392-42be-4c46-af31-9c973821abec)
 
-* Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes"
+* Ejecutamos los siguientes comandos en "Command Package Manager" o "Consola Manejadora de Paquetes" (mismo si haces sqlite o sqlserver)
 1. `Enable migrations` (creo que ya no funciona)
 2. `Add-Migration` [nombre para base de datos]
 3. `Update-Database`
@@ -111,6 +111,7 @@ Para actualizar una clase o algo asi y volverlo a meter en la base de datos reco
 
 # Capacitacion 29/04/2024
 Consejos: Siempre que hagas un cambio en la base de datos, guardalo!. Picale guardar
+En vez de usar .usesqlite usa .usesqlserver
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
