@@ -48,7 +48,7 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 
 ## Encarpetado de archivos.
 * Explicacion: Se agregan en español normalmente
-* Ejemplo: En la arquitectura dd los repositorio su carpeta se llama "repositorio" o servicios como "servicios".
+* Ejemplo: En la arquitectura dd los repositorio su carpeta se llama "repositorio" o servicios c"servicio".
 
 ## Archivos
 * Nomenclatura: PascalCase.
