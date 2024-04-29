@@ -109,6 +109,8 @@ Para actualizar una clase o algo asi y volverlo a meter en la base de datos reco
 
 * Gund, J. (2023). Code First Migrations in Entity Framework. Retrieved April 25, 2024, from C-sharpcorner.com website: https://www.c-sharpcorner.com/UploadFile/26b237/code-first-migrations-in-entity-framework/
 
+# Capacitacion 29/04/2024
+Consejos: Siempre que hagas un cambio en la base de datos, guardalo!. Picale guardar
 
 ## Notas
 * **Instanciar un objeto** es inicializarlo. Por ejemplo: `Cliente cliente = new Cliente();`
