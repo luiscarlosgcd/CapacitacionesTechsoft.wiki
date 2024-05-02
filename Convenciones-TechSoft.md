@@ -48,12 +48,12 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 
 ###DTOs request
 * Nomenclatura: PascalCase con singularidad
-* Explicacion: [Sustantivo]Query
+* Explicacion: [Sustantivo]Create
 * Ejemplo: ClienteQuery
 
 ###DTOs response
 * Nomenclatura: PascalCase con singularidad
-* Explicacion: [Sustantivo]Create
+* Explicacion: [Sustantivo]Query
 * Ejemplo: ClienteCreate
 
 
