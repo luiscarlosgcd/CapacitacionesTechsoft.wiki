@@ -34,6 +34,15 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Nomenclatura: kebab-case
 * Explicacion: api-funcion (no estoy seguro, mejor confirma)
 
+### Rutas de APIs
+* Nomenclatura: camelCase posiblemente es el kebab-case
+* Explicacion: api/[sustantivo en plural]
+* Ejemplo: api/clientes
+
+### Nombre visual de APIs
+* Nomenclatura: PascalCase y en español
+* Explicacion: [funcion en español][Controlador que apunta][Otra informacion importante]
+
 ## Entidades (modelos, tal vez Dtos)
 * Nomenclatura: PascalCase con singularidad
 
