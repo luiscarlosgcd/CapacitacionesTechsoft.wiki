@@ -43,8 +43,19 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Nomenclatura: PascalCase y en español
 * Explicacion: [funcion en español][Controlador que apunta][Otra informacion importante]
 
-## Entidades (modelos, tal vez Dtos)
+## Entidades (modelos)
 * Nomenclatura: PascalCase con singularidad
+
+###DTOs request
+* Nomenclatura: PascalCase con singularidad
+* Explicacion: [Sustantivo]Query
+* Ejemplo: ClienteQuery
+
+###DTOs response
+* Nomenclatura: PascalCase con singularidad
+* Explicacion: [Sustantivo]Create
+* Ejemplo: ClienteCreate
+
 
 ### Variables de Modelos
 * Nomenclatura: PascalCase con singularidad o pluralidad depende si estamos poniendo una lista o no
