@@ -35,7 +35,7 @@ Estos refieren a los tipos de herramientas. Por ejemplo un boton, gridView, etc.
 * Explicacion: api-funcion (no estoy seguro, mejor confirma)
 
 ### Rutas de APIs
-* Nomenclatura: camelCase posiblemente es el kebab-case
+* Nomenclatura: camelCase y kebab-case
 * Explicacion: api/[sustantivo en plural]
 * Ejemplo: api/clientes
 
