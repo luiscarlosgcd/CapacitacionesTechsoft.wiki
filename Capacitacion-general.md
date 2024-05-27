@@ -29,7 +29,9 @@ Por ejemplo, podrías tener un conjunto de clases que manejan operaciones espec�
 "Asociado con un tipo en lugar de cualquier instancia del tipo"
 Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Dominio de aplicación) ya sea que tenga 0 instancias o un millón; **no necesita una instancia** para acceder a un miembro estático, etc. No necesita y no puede instanciar y usar dicha funcion. Debes trabajar con la clase y su funcion estatica. Por tanto no puedes trabajar con valores asignados en los atributos** de un objeto (no puedes trabajar con this).
 
-> Por ejemplo:
+> 
+***
+Por ejemplo:
 
 > Sin static:
 > public class Persona{
