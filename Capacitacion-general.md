@@ -29,44 +29,42 @@ Por ejemplo, podrías tener un conjunto de clases que manejan operaciones espec�
 "Asociado con un tipo en lugar de cualquier instancia del tipo"
 Entonces hay un conjunto de variables estáticas para un tipo (dentro de un Dominio de aplicación) ya sea que tenga 0 instancias o un millón; **no necesita una instancia** para acceder a un miembro estático, etc. No necesita y no puede instanciar y usar dicha funcion. Debes trabajar con la clase y su funcion estatica. Por tanto no puedes trabajar con valores asignados en los atributos** de un objeto (no puedes trabajar con this).
 
-> 
-***
 Por ejemplo:
 
-> Sin static:
-> public class Persona{
->    public string Nombre {get;set;}
->    public string Apellido {get;set;}
+Sin static:
+`public class Persona{`
+    `public string Nombre {get;set;}`
+    `public string Apellido {get;set;}`
 
->    public string getFullName()
->    {
->        return $"{this.Apellido}, {this.Nombre}";
->    }
+    `public string getFullName()`
+    `{`
+        `return $"{this.Apellido}, {this.Nombre}";`
+    `}`
 
-> }
+ `}`
 
-> Persona p1 = new Persona();
-> p1.Nombre = "Andres";
-> p1.Apellido = "Lopez";
-> textbox1.Text = p1.getFullName();
+` Persona p1 = new Persona();`
+ `p1.Nombre = "Andres";`
+ `p1.Apellido = "Lopez";`
+ `textbox1.Text = p1.getFullName();`
 
-> con static:
-> public class Persona
-> {
->    public string Nombre {get;set;}
->    public string Apellido {get;set;}
+ con static:
+` public class Persona`
+ `{`
+    `public string Nombre {get;set;}`
+    `public string Apellido {get;set;}`
 
->    public static string getFullName(Persona p)
->    {
->        return $"{p.Apellido}, {p.Nombre}";
->    }
+    `public static string getFullName(Persona p)`
+    `{`
+        `return $"{p.Apellido}, {p.Nombre}";`
+    `}`
 
-> }
+ `}`
 
-> Persona p1 = new Persona();
-> p1.Nombre = "Andres";
-> p1.Apellido = "Lopez";
-> textbox1.Text = Persona.getFullName(p1);
+ ``Persona p1 = new Persona();``
+ ``p1.Nombre = "Andres";``
+ ``p1.Apellido = "Lopez";``
+ ``textbox1.Text = Persona.getFullName(p1);``
 
 
 # Capacitacion 23/04/2024
